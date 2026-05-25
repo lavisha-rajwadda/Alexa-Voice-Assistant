@@ -1,0 +1,11 @@
+scikit-learn 
+sounddevice 
+torch 
+pandas 
+numpy 
+pyautogui 
+scipy 
+openai-whisper 
+pyttsx3
+SpeechRecognition
+pydub
