@@ -22,9 +22,4 @@ Before running the project, ensure you have the following installed:
 * A working microphone and speaker setup (My os is linux mint)
 * Necessary API Keys
 
-## 🚀 Installation
 
-**1. Clone the repository**
-```bash
-git clone [https://github.com/yourusername/alexa-voice-assistant.git](https://github.com/yourusername/alexa-voice-assistant.git)
-cd alexa-voice-assistant
